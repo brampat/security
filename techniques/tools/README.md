@@ -22,6 +22,7 @@
 * [Hunter.io](https://hunter.io/): E-mail address search engine
 * [HIBP](https://haveibeenpwned.com/): Have I Been Pwned, see if an account (based on mail-address) has been breached and in what leak
 * [Pipl](https://pipl.com/): People Search engine
+* [UserSearch](https://usersearch.com/): Username, email and phone research with integrated public and premium data sources in one platform. Some username searches need no account; full access requires an account and premium data is paid.
 * [OSInt](https://osintframework.com/): Information gathering from free and semi-free resources. Links to many other search engines.
 * [Intel Techniques](https://inteltechniques.com/tools/)
 
